@@ -6,7 +6,7 @@
 const userName = "John Doe";
 const findUserById = (id) => { /* ... */ };
 ```
-
+<br><br>
 ## Mongoose 모델 정의
 - Mongoose 스키마는 별도의 models 디렉토리에 분리하여 정의
 - 스키마 정의 시, timestamps 옵션을 통해 자동으로 생성 및 수정 시간을 기록
@@ -17,7 +17,7 @@ const userSchema = new mongoose.Schema({
   password: { type: String, required: true },
 }, { timestamps: true });
 ```
-
+<br><br>
 ## 비동기 코드 처리
 - Async/Await: 비동기 코드를 작성할 때 async/await 패턴을 사용하여 콜백 지옥을 방지하고, 에러 처리를 위해 try/catch 블록을 사용
 - Promise는 then과 catch를 남용하게 되면 중첩된 체이닝 문제가 생길 수 있음
@@ -32,7 +32,7 @@ const getUser = async (req, res) => {
   }
 };
 ```
-
+<br><br>
 ## 환경 변수 관리
 dotenv를 사용하여 민감한 정보를 .env 파일에 저장합니다. 중요한 정보를 하드코딩하지 않도록 주의하고, .env 파일은 .gitignore에 추가합니다.
 ```
@@ -41,7 +41,7 @@ require('dotenv').config();
 const dbConnection = process.env.DB_CONNECTION_STRING;
 mongoose.connect(dbConnection, { useNewUrlParser: true, useUnifiedTopology: true });
 ```
-
+<br><br>
 ## 코드 문서화 (리팩토링 하면서 정리)
 JSDoc: 코드에 대한 설명을 제공하기 위해 JSDoc을 사용합니다. 이를 통해 함수, 매개변수, 반환값 등을 문서화합니다.
 ```
